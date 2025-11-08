@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <rect width="200" height="200" fill="#2d2a7d"/>
+  <g transform="translate(50, 40)">
+    <!-- Stair steps in gradient colors -->
+    <rect x="0" y="80" width="20" height="20" fill="#2d2a7d"/>
+    <rect x="20" y="60" width="20" height="20" fill="#d62d4c"/>
+    <rect x="40" y="40" width="20" height="20" fill="#7bc83f"/>
+    <rect x="60" y="20" width="20" height="20" fill="#4db8e0"/>
+    <!-- Figure -->
+    <circle cx="75" cy="15" r="8" fill="#2d2a7d"/>
+    <rect x="70" y="25" width="10" height="15" fill="#2d2a7d"/>
+    <rect x="65" y="40" width="6" height="12" fill="#2d2a7d"/>
+    <rect x="79" y="40" width="6" height="12" fill="#2d2a7d"/>
+  </g>
+</svg>
